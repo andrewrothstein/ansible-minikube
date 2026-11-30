@@ -5,3 +5,5 @@
   version: v1.5.1
 - name: andrewrothstein.libvirt
   version: 1.0.3
+- name: andrewrothstein.alpineglibcshim
+  version: v5.0.0
