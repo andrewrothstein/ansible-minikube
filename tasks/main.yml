@@ -1,4 +1,7 @@
 ---
+- name: Installing andrewrothstein.alpineglibcshim
+  ansible.builtin.include_role:
+    name: andrewrothstein.alpineglibcshim
 - name: Installing andrewrothstein.unarchivedeps
   ansible.builtin.include_role:
     name: andrewrothstein.unarchivedeps
