@@ -1,9 +1,22 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# 3.2.0
 - name: andrewrothstein.unarchivedeps
-  version: 3.2.0
+  src: https://github.com/andrewrothstein/ansible-unarchivedeps.git
+  scm: git
+  version: 38cb51481ddd9e2b35c626f1cf55b032e8ac995e
+# v1.5.13
 - name: andrewrothstein.kubectl
-  version: v1.5.1
+  src: https://github.com/andrewrothstein/ansible-kubectl.git
+  scm: git
+  version: 97d8dd2678e8833220a4936284d4b7d0b41cdafa
+# 1.0.4
 - name: andrewrothstein.libvirt
-  version: 1.0.3
+  src: https://github.com/andrewrothstein/ansible-libvirt.git
+  scm: git
+  version: cde0da68ca6cc6bcced03ee39597af5ef716137c
+# v5.0.1
 - name: andrewrothstein.alpineglibcshim
-  version: v5.0.0
+  src: https://github.com/andrewrothstein/ansible-alpineglibcshim.git
+  scm: git
+  version: 0aba3b32455bc64553aef871bf20f6e7363f9af2
